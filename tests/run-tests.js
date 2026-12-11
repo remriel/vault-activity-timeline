@@ -11,6 +11,7 @@ const resolve = Module._resolveFilename;
 Module._resolveFilename = function (id, ...args) {
   return id === 'obsidian' ? path.join(__dirname, 'stubs/obsidian/index.js') : resolve.call(this, id, ...args);
 };
+process.env.TZ = 'America/Los_Angeles';
 const PluginClass = require('../main.js');
 Module._resolveFilename = resolve;
 const T = PluginClass.__test;

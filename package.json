@@ -1,0 +1,9 @@
+{
+  "name": "vault-activity-timeline",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node --check main.js",
+    "test": "node tests/run-tests.js"
+  }
+}

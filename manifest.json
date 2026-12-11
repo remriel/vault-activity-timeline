@@ -1,0 +1,10 @@
+{
+  "id": "vault-activity-timeline",
+  "name": "Vault Activity Timeline",
+  "version": "1.0.0",
+  "minAppVersion": "1.12.0",
+  "description": "See when your notes were created or edited in a color-coded timeline. Open notes from the chart and track repeat edits.",
+  "author": "Remriel",
+  "authorUrl": "https://github.com/remriel",
+  "isDesktopOnly": true
+}
